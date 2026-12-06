@@ -2,12 +2,12 @@
 
 ![Antigravity Suite Banner](assets/hero-banner.jpg)
 
-# 🚀 Antigravity Suite — مجموعه کامل و یکپارچه ویندوز
+# 🚀 Antigravity Suite — مجموعه کامل و یکپارچه (ویندوز + لینوکس)
 
 **همه ابزارهای ضروری Antigravity در یک فایل نصاب ساده — بدون نیاز به دانش فنی، بدون تنظیمات پیچیده، آماده استفاده در ۳۰ ثانیه!**
 
-[![Download Latest Release](https://img.shields.io/badge/⬇️_دانلود_نسخه_جدید_ویندوز-v2.8.3-6366F1?style=for-the-badge)](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Windows-10_%7C_11_(64--bit)-0078D6?style=for-the-badge&logo=windows)](#مشخصات-سیستم-مورد-نیاز)
+[![Download Latest Release](https://img.shields.io/badge/⬇️_دانلود_نسخه_جدید-v2.9.1-6366F1?style=for-the-badge)](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows_%26_Linux-.exe_%7C_.deb_%7C_.tar.gz-0078D6?style=for-the-badge)](#نصب-سریع-فقط-۳-قدم)
 [![Privacy](https://img.shields.io/badge/حریم_خصوصی-کاملاً_پاک_و_امن-10B981?style=for-the-badge)](#امنیت-و-حریم-خصوصی)
 
 </div>
@@ -16,17 +16,23 @@
 
 ## ⚡ نصب سریع (فقط ۳ قدم!)
 
-1. از صفحه **[دانلود آخرین نسخه (Releases)](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)** فایل **`AntigravitySuite-Setup-v2.8.3.exe`** را دانلود کنید.
-2. روی فایل دانلودشده دابل‌کلیک کنید و فقط دکمه‌های **Next ← Next ← Install** را بزنید (نیازی به نصب پایتون یا دسترسی Administrator هم ندارد!).
-3. تمام! تمام ابزارها، اصلاحات، راست‌چین فارسی، افزونه‌ها و هارنس فیکس به صورت خودکار نصب و فعال می‌شوند و میانبرها روی **دسکتاپ** و **منوی استارت** شما ساخته می‌شوند.
+1. از صفحه **[دانلود آخرین نسخه (Releases)](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)** فایل نصاب متناسب با سیستم خودتان را دریافت کنید:
+   - **ویندوز (۱۰ و ۱۱ — ۶۴ بیتی):** **`AntigravitySuite-Setup-v2.9.1.exe`**
+   - **لینوکس (Debian / Ubuntu / Mint / Pop!_OS):** **`antigravity-suite_2.9.1_amd64.deb`** (یا `arm64.deb`)
+   - **سایر توزیع‌های لینوکس (Arch / Fedora / openSUSE):** **`AntigravitySuite-v2.9.1-linux-x86_64.tar.gz`** (یا `arm64.tar.gz`)
+2. روی ویندوز کافیست دابل‌کلیک کرده و **Next ← Next ← Install** را بزنید (روی لینوکس: `sudo apt install ./antigravity-suite_2.9.1_amd64.deb` یا اجرای `./install.sh`).
+3. تمام! تمام ابزارها، اصلاحات، راست‌چین فارسی، هر ۶ افزونه IDE، هارنس فیکس و دستیار کروم `QR → SMS` آماده استفاده می‌شوند و میانبرها روی **دسکتاپ** و **منوی استارت/اپلیکیشن** ساخته می‌شوند.
 
 ---
 
-### ✨ تازه‌های نسخه `v2.8.3`
-- **💬 تاریخچه چت مشترک بدون اشغال فضای هارد (NTFS Hardlink):** همه پروفایل‌های ایزوله می‌توانند تاریخچه گفتگوها را با **۰ بایت کپی اضافه** روی فایل‌های یکسان به اشتراک بگذارند (در حالی که توکن‌ها و اکانت‌ها ۱۰۰٪ ایزوله و مجزا می‌مانند).
-- **🔗 باز شدن کامل لینک‌های خارجی در `Antigravity IDE` 1.107+:** اصلاح پچ مرورگر با سازگاری کامل ESM بدون تداخل یا ادغام پنجره‌های اکانت‌های مختلف.
-- **📌 بازگشت همیشگی به جیمیل اصلی هر شورت‌کات (`--email` + `.primary_account`):** با سوئیچ موقت اکانت در یک پنجره، پس از بستن و باز کردن دوباره شورت‌کات همان جیمیل اصلی باز می‌گردد.
-- **🔐 رفع خطای `401 / Sign in again` و نمایش کامل Quick Access ویندوز در Open Folder.**
+### ✨ تازه‌های نسخه `v2.9.1` و `v2.9.0`
+- **📲 دستیار هوشمند عبور از QR تایید گوگل به پیامک ۶ رقمی (`Google QR → SMS Helper v2.0`):**
+  - یکپارچه‌شده در نصاب، `Antigravity Manager` و VSIX (به همراه فایل مستقل `google-qr-sms-helper-v2.0.0.zip` در صفحه Release).
+  - تبدیل صفحه کد QR ورود گوگل به تایید پیامکی/صوتی با ۱ کلیک یا تمام‌خودکار هنگام لاگین از Antigravity (مسیر Cloud Shell ← `Verify` ← `iPad Mini` ← انتخاب خودکار SMS فارسی/انگلیسی).
+- **🎯 همگام‌سازی خودکار اکانت Antigravity با پروفایل کروم/اج:** هنگام سوئیچ بین اکانت‌ها، باز کردن پنجره ایزوله یا رفرش پنجره، پروفایل کرومِ منطبق با همان جیمیل به‌صورت خودکار انتخاب می‌شود تا مرورگر با اکانت درست باز شود.
+- **🎨 طراحی جمع‌وجور و مدرن کارت دستیار در سایدبار IDE + لاگ عیب‌یابی متمرکز (`V4`).**
+- **🐧 پشتیبانی ۱۰۰٪ بومی از لینوکس (`x86_64` و `ARM64` در `.deb` و `.tar.gz`):** تمامی قابلیت‌های ایزوله‌سازی، ۶ افزونه، باینری‌های بومی Go، فونت وزیرمتن و ابزارهای CLI به صورت کامل روی لینوکس.
+- **💬 تاریخچه چت مشترک بدون کپی (NTFS / POSIX Hardlink)، رفع خطای `401 / Sign in again`، اسکوپ `auth/aicode` و تشخیص هوشمند VPN TUN.**
 
 ---
 
