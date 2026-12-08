@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Antigravity Suite Open-Source Uninstaller v3.1.1</title>
+    <style>
+      body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 24px; }
+      .card { max-width: 780px; margin: 0 auto; background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; }
+      h1 { margin: 0 0 8px; font-size: 20px; }
+      p.sub { margin: 0 0 18px; color: #94a3b8; font-size: 13px; }
+      label.row { display: flex; gap: 10px; align-items: flex-start; padding: 12px; border: 1px solid #334155; border-radius: 12px; margin-bottom: 10px; cursor: pointer; }
+      label.danger { border-color: rgba(244,63,94,.45); background: rgba(244,63,94,.08); }
+      .actions { display: flex; gap: 10px; margin-top: 16px; }
+      button { border: none; border-radius: 10px; padding: 10px 16px; font-weight: 700; cursor: pointer; }
+      .btn-dry { background: rgba(99,102,241,.2); color: #c7d2fe; border: 1px solid rgba(99,102,241,.45); }
+      .btn-run { background: #e11d48; color: #fff; }
+      pre { background: #020617; color: #e2e8f0; padding: 14px; border-radius: 10px; font-size: 12px; direction: ltr; text-align: left; overflow: auto; max-height: 280px; margin-top: 16px; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>حذف ایمن و بازگردانی کارخانه (Open-Source Rust Uninstaller v3.1.1)</h1>
+      <p class="sub">محافظت سخت از Downloads، Desktop، پوشه اجرای فایل، C:\Gravity-3 و عدم عبور از NTFS Junctionها فعال است.</p>
+      <label class="row"><input type="checkbox" id="revert_ide_patches" checked /><span>بازگردانی پچ‌های IDE و بازسازی چک‌سام product.json</span></label>
+      <label class="row"><input type="checkbox" id="remove_extensions" checked /><span>حذف ۶ افزونه Antigravity Suite</span></label>
+      <label class="row"><input type="checkbox" id="remove_harness" checked /><span>حذف پلاگین‌های Gravity Harness Fix و Diet Mode</span></label>
+      <label class="row"><input type="checkbox" id="remove_shortcuts" checked /><span>پاک‌سازی میانبرهای دسکتاپ</span></label>
+      <label class="row danger"><input type="checkbox" id="reset_cache_and_region" /><span>پاک‌سازی کش لاگین و ریجن IDE (.gemini و AppData)</span></label>
+      <label class="row danger"><input type="checkbox" id="delete_profiles" /><span>حذف پوشه پروفایل‌های ایزوله (پروفایل C:\Gravity-3 و لینک‌های Junction به Downloads محافظت می‌شوند)</span></label>
+      <div class="actions">
+        <button class="btn-dry" onclick="runUninstall(true)">پیش‌نمایش ایمن (Dry Run)</button>
+        <button class="btn-run" onclick="runUninstall(false)">اجرای حذف و بازگردانی</button>
+      </div>
+      <pre id="out">آماده اجرا...</pre>
+    </div>
+    <script>
+      async function runUninstall(dry) {
+        const body = {
+          revert_ide_patches: document.getElementById('revert_ide_patches').checked,
+          remove_extensions: document.getElementById('remove_extensions').checked,
+          remove_harness: document.getElementById('remove_harness').checked,
+          remove_shortcuts: document.getElementById('remove_shortcuts').checked,
+          reset_cache_and_region: document.getElementById('reset_cache_and_region').checked,
+          delete_profiles: document.getElementById('delete_profiles').checked,
+          dry_run: dry,
+        };
+        document.getElementById('out').textContent = 'Running...';
+        const res = await fetch('/api/uninstall/run', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(body) });
+        const json = await res.json();
+        document.getElementById('out').textContent = JSON.stringify(json, null, 2);
+      }
+    </script>
+  </body>
+</html>

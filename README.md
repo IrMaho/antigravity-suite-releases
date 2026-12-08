@@ -2,13 +2,13 @@
 
 ![Antigravity Suite Banner](assets/hero-banner.jpg)
 
-# 🚀 Antigravity Suite v3.1.0 — هارنس بومی ضدتوکن‌سوزی، Auto-Compact و دستیار QR → SMS
+# 🚀 Antigravity Suite v3.1.1 — رفع کامل باگ Get Started، ایمن‌سازی و اوپن‌سورس Uninstaller
 
-**هسته ۱۰۰٪ بومی Rust + TypeScript برای ویندوز و لینوکس (صفر Python / صفر Tkinter) — با محافظ بومی `antigravity-guard`، Auto-Compact هوشمند در `95K` توکن، `turbo-kernel` گزینشی، دستیار `Google QR → SMS Helper v2.0` و تشخیص دقیق اکانت‌های منقضی/لغوشده!**
+**هسته ۱۰۰٪ بومی Rust + TypeScript برای ویندوز و لینوکس (صفر Python / صفر Tkinter) — همراه با پورت کامل پچ‌های مرورگر OAuth و توقف ریدانلود در `Launch IDE`، آن‌اینستالر بازمتن و ضد-Junction، محافظ بومی `antigravity-guard` و Auto-Compact در `95K` توکن!**
 
-[![Download Latest Release](https://img.shields.io/badge/⬇️_دانلود_نسخه_جدید-v3.1.0-6366F1?style=for-the-badge)](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)
+[![Download Latest Release](https://img.shields.io/badge/⬇️_دانلود_نسخه_جدید-v3.1.1-6366F1?style=for-the-badge)](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows_%26_Linux-.exe_%7C_.deb_%7C_.tar.gz-0078D6?style=for-the-badge)](#نصب-سریع-فقط-۴-بسته-کامل-و-بدون-سردرگمی)
-[![Privacy](https://img.shields.io/badge/حریم_خصوصی-کاملاً_پاک_و_امن-10B981?style=for-the-badge)](#امنیت-و-حریم-خصوصی)
+[![Open-Source Uninstaller](https://img.shields.io/badge/Uninstaller_Source-Open_Source_Rust-10B981?style=for-the-badge)](uninstaller-src/)
 
 </div>
 
@@ -20,14 +20,23 @@
 
 | سیستم‌عامل | فایل پیشنهادی | حجم | روش نصب |
 | :--- | :--- | :---: | :--- |
-| **ویندوز ۱۰ و ۱۱ (نصاب ۱-کلیکی — پیشنهادی)** | **[`AntigravitySuite-Setup-v3.1.0.exe`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.0/AntigravitySuite-Setup-v3.1.0.exe)** | ~35.7 MB | اجرا ← `Next` ← `Install` (شورت‌کات‌ها، هارنس و اکستنشن‌های نسخه قبلی خودکار آپدیت می‌شوند) |
-| **ویندوز (نسخه پرتابل بدون نصب)** | **[`AntigravitySuite-v3.1.0-windows-x64.zip`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.0/AntigravitySuite-v3.1.0-windows-x64.zip)** | ~49.5 MB | استخراج فایل ZIP و اجرای مستقیم `AntigravityManager.exe` |
-| **لینوکس (Ubuntu / Debian / Mint — پیشنهادی)** | **[`antigravity-suite_3.1.0_amd64.deb`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.0/antigravity-suite_3.1.0_amd64.deb)** | ~36.7 MB | `sudo apt install ./antigravity-suite_3.1.0_amd64.deb` |
-| **لینوکس (Arch / Fedora / سایر توزیع‌ها)** | **[`AntigravitySuite-v3.1.0-linux-x86_64.tar.gz`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.0/AntigravitySuite-v3.1.0-linux-x86_64.tar.gz)** | ~40.2 MB | `tar -xzf AntigravitySuite-v3.1.0-linux-x86_64.tar.gz && cd AntigravitySuite-v3.1.0-linux-x86_64 && ./install.sh` |
+| **ویندوز ۱۰ و ۱۱ (نصاب ۱-کلیکی — پیشنهادی)** | **[`AntigravitySuite-Setup-v3.1.1.exe`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.1/AntigravitySuite-Setup-v3.1.1.exe)** | ~35.9 MB | اجرا ← `Next` ← `Install` (شورت‌کات‌ها، هارنس و اکستنشن‌های نسخه قبلی خودکار آپدیت می‌شوند) |
+| **ویندوز (نسخه پرتابل بدون نصب)** | **[`AntigravitySuite-v3.1.1-windows-x64.zip`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.1/AntigravitySuite-v3.1.1-windows-x64.zip)** | ~50.5 MB | استخراج فایل ZIP و اجرای مستقیم `AntigravityManager.exe` |
+| **لینوکس (Ubuntu / Debian / Mint — پیشنهادی)** | **[`antigravity-suite_3.1.1_amd64.deb`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.1/antigravity-suite_3.1.1_amd64.deb)** | ~33.8 MB | `sudo apt install ./antigravity-suite_3.1.1_amd64.deb` |
+| **لینوکس (Arch / Fedora / سایر توزیع‌ها)** | **[`AntigravitySuite-v3.1.1-linux-x86_64.tar.gz`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.1/AntigravitySuite-v3.1.1-linux-x86_64.tar.gz)** | ~41.2 MB | `tar -xzf AntigravitySuite-v3.1.1-linux-x86_64.tar.gz && cd AntigravitySuite-v3.1.1-linux-x86_64 && ./install.sh` |
 
 ---
 
-### ✨ تازه‌های نسخه `v3.1.0`
+### 🔧 اصلاحات حیاتی نسخه `v3.1.1` و امنیت کامل Uninstaller
+
+- **🚀 رفع گیرکردن لودینگ پس از `Launch IDE` ← `Get started` (پورت کامل پچ‌های ایزولاسیون و مرورگر به Rust):**
+  - پورت کامل پچ‌های مرورگر OAuth روی `out/main.js` (`doOpenShellExternal` و `login`) و `extensions/agy/vscode/extension.js` (`handleInterceptedAuthUrl` و `openUrl`) + محاسبه مجدد چک‌سام `product.json` و اعتبارسنجی `node --check`.
+  - بازگرداندن پچ‌های `ANTIGRAVITY_SKIP_REDOWNLOAD_WHEN_VALID` (توقف بررسی آنلاین ۳ ثانیه‌ای و ریدانلود باینری `agy`) و `ANTIGRAVITY_SAFE_BIN_MKDIR_PATCH` به `--apply-isolation` و اجرای خودکار با کش `(mtime + size)` پیش از هر بار `Launch IDE` + تزریق خودکار ۶ افزونه VSIX در پروفایل‌های تازه.
+- **🛡️ کد آن‌اینستالر جدید Rust به‌صورت کاملاً اوپن‌سورس منتشر شد ([`uninstaller-src/`](uninstaller-src/)):**
+  - تمام نسخه‌های قدیمی `v2.0.0` تا `v2.9.1` (که فایل مستقل پایتونی `AntigravitySuite-Uninstaller.exe` در آن‌ها باگ پاک‌کردن پوشه محل اجرا مثل `Downloads` را داشت) و همچنین ریلیزهای `v3.0.0`/`v3.1.0` برای ایمنی کامل کاربران **به‌طور کامل از گیتهاب حذف شدند**.
+  - آن‌اینستالر جدید Rust در [`uninstaller-src/`](uninstaller-src/) دارای گارد سخت `is_safe_to_delete_dir` (ممنوعیت مطلق حذف پوشه محل اجرا، `Downloads`، `Desktop`، `Documents`، `USERPROFILE` و `C:\Gravity-3`) و حذف ایمن ضد-Junction (`remove_dir_safe_no_follow`) است که می‌توانید خودتان سورس آن را بررسی و با `cargo test` تست کنید.
+
+### ✨ قابلیت‌های هسته `v3.1.x`
 
 - **🛡️ هارنس بومی ضدباگ و کم‌مصرف (`antigravity-guard` + `turbo-efficiency`):**
   - آزادی کامل ابزارهای بومی IDE (`read_file`، `edit_file`، `write_file`) بدون کوچک‌کردن مخفی رنج‌ها یا محدودیت ویرایش ۶۰ خطی.
@@ -70,6 +79,6 @@
 
 ### 📥 آماده شروع هستید؟
 
-**[⬇️ دانلود مستقیم Antigravity Suite v3.1.0 برای ویندوز و لینوکس](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)**
+**[⬇️ دانلود مستقیم Antigravity Suite v3.1.1 برای ویندوز و لینوکس](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)** · **[🔍 بررسی کد بازمتن Uninstaller](uninstaller-src/)**
 
 </div>
