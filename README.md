@@ -2,11 +2,11 @@
 
 ![Antigravity Suite Banner](assets/hero-banner.jpg)
 
-# 🚀 Antigravity Suite v3.1.4 — سازگاری کامل با Antigravity 2.40.0 و Antigravity IDE 2.10.0 + حالت پرتابل واقعی (True Portable Mode)
+# 🚀 Antigravity Suite v3.1.5 — سازگاری کامل با Antigravity 2.40.0 و Antigravity IDE 2.10.0 + حالت پرتابل واقعی (True Portable Mode)
 
 **هسته ۱۰۰٪ بومی Rust + TypeScript برای ویندوز و لینوکس (صفر Python / صفر Tkinter) — پشتیبانی کامل از نسخه‌های جدید (`Desktop 2.40.0` و `IDE 2.10.0`)، نسخه‌های فعلی (`2.34.0` / `2.9.0`) و نسخه‌های قبلی (`v1.x`) همراه با آنلاک Location Fixer `disp32+disp8+ARM64`، آنتی‌آپدیت `app.asar`، قفل چک‌سام `agy.exe`، حالت پرتابل واقعی با جابه‌جایی خودکار پروفایل‌ها و محافظت کامل Prefix Cache!**
 
-[![Download Latest Release](https://img.shields.io/badge/⬇️_دانلود_نسخه_جدید-v3.1.4-6366F1?style=for-the-badge)](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)
+[![Download Latest Release](https://img.shields.io/badge/⬇️_دانلود_نسخه_جدید-v3.1.5-6366F1?style=for-the-badge)](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows_%26_Linux-.exe_%7C_.deb_%7C_.tar.gz-0078D6?style=for-the-badge)](#نصب-سریع-فقط-۴-بسته-کامل-و-بدون-سردرگمی)
 [![Open-Source Uninstaller](https://img.shields.io/badge/Uninstaller_Source-Open_Source_Rust-10B981?style=for-the-badge)](uninstaller-src/)
 
@@ -20,14 +20,14 @@
 
 | سیستم‌عامل | فایل پیشنهادی | حجم | روش نصب |
 | :--- | :--- | :---: | :--- |
-| **ویندوز ۱۰ و ۱۱ (نصاب ۱-کلیکی — پیشنهادی)** | **[`AntigravitySuite-Setup-v3.1.4.exe`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.4/AntigravitySuite-Setup-v3.1.4.exe)** | ~26.9 MB | اجرا ← `Next` ← `Install` (شورت‌کات‌ها، هارنس و اکستنشن‌های نسخه قبلی خودکار آپدیت می‌شوند) |
-| **ویندوز (نسخه پرتابل واقعی — بدون نصب)** | **[`AntigravitySuite-v3.1.4-windows-x64.zip`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.4/AntigravitySuite-v3.1.4-windows-x64.zip)** | ~41.2 MB | استخراج فایل ZIP و اجرای `AntigravityManager.exe` (پروفایل‌ها و تنظیمات در کنار خود پوشه!) |
-| **لینوکس (Ubuntu / Debian / Mint — پیشنهادی)** | **[`antigravity-suite_3.1.4_amd64.deb`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.4/antigravity-suite_3.1.4_amd64.deb)** | ~34.0 MB | `sudo apt install ./antigravity-suite_3.1.4_amd64.deb` |
-| **لینوکس (Arch / Fedora / سایر توزیع‌ها)** | **[`AntigravitySuite-v3.1.4-linux-x86_64.tar.gz`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.4/AntigravitySuite-v3.1.4-linux-x86_64.tar.gz)** | ~41.4 MB | `tar -xzf AntigravitySuite-v3.1.4-linux-x86_64.tar.gz && cd AntigravitySuite-v3.1.4-linux-x86_64 && ./install.sh` |
+| **ویندوز ۱۰ و ۱۱ (نصاب ۱-کلیکی — پیشنهادی)** | **[`AntigravitySuite-Setup-v3.1.5.exe`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.5/AntigravitySuite-Setup-v3.1.5.exe)** | ~26.9 MB | اجرا ← `Next` ← `Install` (شورت‌کات‌ها، هارنس و اکستنشن‌های نسخه قبلی خودکار آپدیت می‌شوند) |
+| **ویندوز (نسخه پرتابل واقعی — بدون نصب)** | **[`AntigravitySuite-v3.1.5-windows-x64.zip`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.5/AntigravitySuite-v3.1.5-windows-x64.zip)** | ~41.2 MB | استخراج فایل ZIP و اجرای `AntigravityManager.exe` (پروفایل‌ها و تنظیمات در کنار خود پوشه!) |
+| **لینوکس (Ubuntu / Debian / Mint — پیشنهادی)** | **[`antigravity-suite_3.1.5_amd64.deb`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.5/antigravity-suite_3.1.5_amd64.deb)** | ~34.0 MB | `sudo apt install ./antigravity-suite_3.1.5_amd64.deb` |
+| **لینوکس (Arch / Fedora / سایر توزیع‌ها)** | **[`AntigravitySuite-v3.1.5-linux-x86_64.tar.gz`](https://github.com/IrMaho/antigravity-suite-releases/releases/download/v3.1.5/AntigravitySuite-v3.1.5-linux-x86_64.tar.gz)** | ~41.4 MB | `tar -xzf AntigravitySuite-v3.1.5-linux-x86_64.tar.gz && cd AntigravitySuite-v3.1.5-linux-x86_64 && ./install.sh` |
 
 ---
 
-### 🔥 تازه‌ها و اصلاحات کلیدی نسخه `v3.1.4`
+### 🔥 تازه‌ها و اصلاحات کلیدی نسخه `v3.1.5`
 
 - **🔓 سازگاری ۱۰۰٪ با `Antigravity Desktop 2.40.0` و `Antigravity IDE 2.10.0` (در کنار نسخه‌های قبلی):**
   - اضافه شدن الگوی `x64 disp32` در `Location Fixer`، هسته Rust و `Account Switcher` برای آنلاک کامل `language_server.exe` و `agy.exe` در بیلدهای `2.40.0+` + پشتیبانی `disp8` و `ARM64` + آنلاک خودکار پیش از اجرای دسکتاپ.
@@ -72,6 +72,6 @@
 
 ### 📥 آماده شروع هستید؟
 
-**[⬇️ دانلود مستقیم Antigravity Suite v3.1.4 برای ویندوز و لینوکس](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)** · **[🔍 بررسی کد بازمتن Uninstaller](uninstaller-src/)**
+**[⬇️ دانلود مستقیم Antigravity Suite v3.1.5 برای ویندوز و لینوکس](https://github.com/IrMaho/antigravity-suite-releases/releases/latest)** · **[🔍 بررسی کد بازمتن Uninstaller](uninstaller-src/)**
 
 </div>
